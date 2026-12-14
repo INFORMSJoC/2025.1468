@@ -1,0 +1,41 @@
+case,paper_cfs_offered_load,method,mean_mrt_error_pct,mean_utilization_error_pct
+1,0.1,Larson and McKnew,0.004,0.003
+1,0.2,Larson and McKnew,0.007,0.009
+1,0.3,Larson and McKnew,0.014,0.016
+1,0.4,Larson and McKnew,0.019,0.026
+1,0.5,Larson and McKnew,0.030,0.038
+1,0.6,Larson and McKnew,0.045,0.056
+1,0.7,Larson and McKnew,0.046,0.064
+1,0.8,Larson and McKnew,0.084,0.121
+1,0.9,Larson and McKnew,0.071,0.092
+1,1.0,Larson and McKnew,0.092,0.134
+1,0.1,Our method,0.003,0.002
+1,0.2,Our method,0.005,0.007
+1,0.3,Our method,0.007,0.012
+1,0.4,Our method,0.009,0.020
+1,0.5,Our method,0.008,0.027
+1,0.6,Our method,0.013,0.041
+1,0.7,Our method,0.012,0.050
+1,0.8,Our method,0.032,0.098
+1,0.9,Our method,0.017,0.076
+1,1.0,Our method,0.030,0.112
+2,0.1,Larson and McKnew,0.003,0.002
+2,0.2,Larson and McKnew,0.009,0.009
+2,0.3,Larson and McKnew,0.017,0.015
+2,0.4,Larson and McKnew,0.022,0.023
+2,0.5,Larson and McKnew,0.034,0.034
+2,0.6,Larson and McKnew,0.053,0.051
+2,0.7,Larson and McKnew,0.055,0.058
+2,0.8,Larson and McKnew,0.089,0.105
+2,0.9,Larson and McKnew,0.083,0.082
+2,1.0,Larson and McKnew,0.100,0.121
+2,0.1,Our method,0.008,0.003
+2,0.2,Our method,0.015,0.009
+2,0.3,Our method,0.025,0.013
+2,0.4,Our method,0.038,0.017
+2,0.5,Our method,0.046,0.023
+2,0.6,Our method,0.036,0.034
+2,0.7,Our method,0.054,0.043
+2,0.8,Our method,0.054,0.074
+2,0.9,Our method,0.065,0.063
+2,1.0,Our method,0.071,0.089

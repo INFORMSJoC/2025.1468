@@ -1,0 +1,73 @@
+{
+  "three_state_defaults": {
+    "regions": 50,
+    "service_rate": 20,
+    "service_rate_radius": 0.2,
+    "response_time_bounds": [1, 10],
+    "epsilon": 0.0001
+  },
+  "arrival_rates_per_unit": [1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 30],
+  "accuracy": {
+    "unit_counts": [4, 6, 8],
+    "replications": 50,
+    "ttc_ratios": [0.8, 1.2],
+    "simulation": {
+      "horizon_per_unit": 150,
+      "time_limit_multiplier": 10
+    }
+  },
+  "scaling": {
+    "arrival_rate_per_call_type": 10,
+    "regions_per_unit": 5
+  },
+  "runtime": {
+    "first_unit_count": 1,
+    "last_unit_count": 50,
+    "unit_count_step": 1,
+    "replications": 20
+  },
+  "iterations": {
+    "first_unit_count": 4,
+    "last_unit_count": 100,
+    "unit_count_step": 4,
+    "replications": 20,
+    "panels": {"a": 0.0001, "b": 0.000001}
+  },
+  "pia": {
+    "units": 8,
+    "regions": 50,
+    "cfs_service_rate": 20,
+    "pia_service_rate": 20,
+    "cfs_arrival_to_service_ratios": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "response_time_bounds": [1, 10],
+    "replications": 20,
+    "cases": [
+      {"case": 1, "A": 1.5, "B": 5, "beta": 0.2},
+      {"case": 2, "A": 1.5, "B": 10, "beta": 0.2}
+    ]
+  },
+  "dispatch_ties": {
+    "replications": 10,
+    "time_limit_multiplier": 500,
+    "batches": [
+      {
+        "unit_counts": [8, 12],
+        "units_per_station": 2,
+        "horizon_by_max_arrival_rate_per_unit": [[5, 50000], [10, 40000], [15, 30000], [null, 15000]]
+      },
+      {
+        "unit_counts": [16],
+        "units_per_station": 4,
+        "horizon_by_max_arrival_rate_per_unit": [[5, 40000], [10, 30000], [15, 20000], [null, 10000]]
+      }
+    ]
+  },
+  "four_state": {
+    "unit_counts": [4, 6],
+    "arrival_rates_per_unit": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20],
+    "ttc_ratio": 1.2,
+    "replications": 10,
+    "time_limit_multiplier": 100,
+    "horizon_by_max_arrival_rate": [[15, 40000], [null, 20000]]
+  }
+}
